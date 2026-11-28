@@ -249,6 +249,40 @@ h2 {
   line-height: 0.93;
 }
 
+.listening-guide {
+  display: grid;
+  width: min(100%, var(--max));
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: clamp(20px, 4vw, 56px);
+  margin: 0 auto;
+  padding: clamp(36px, 5vw, 68px) clamp(20px, 5vw, 74px);
+  border: 1px solid var(--line-dark);
+  background: var(--night-raised);
+}
+
+.listening-guide h2 {
+  max-width: 14ch;
+  font-size: clamp(34px, 4vw, 58px);
+}
+
+.listening-options {
+  display: grid;
+  align-content: center;
+  gap: 12px;
+  max-width: 60ch;
+  color: var(--paper-dim);
+  line-height: 1.55;
+}
+
+.listening-options p {
+  margin: 0;
+}
+
+.listening-options strong,
+.listening-options a {
+  color: var(--paper);
+}
+
 .product {
   display: grid;
   width: min(100%, var(--max));
@@ -533,6 +567,7 @@ h2 {
     min-height: min(72vw, 680px);
   }
 
+  .listening-guide,
   .product,
   .ledger,
   .install {
