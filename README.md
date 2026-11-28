@@ -6,7 +6,7 @@
 
 Listen to live SiriusXM radio on your Mac with media keys, favorites, and a compact, skinnable player.
 
-[Visit Canis97.com](https://canis97.com/)
+**[Visit Canis97.com to see the app and download it ↗](https://canis97.com/)**
 
 [![CI](https://github.com/gabeosx/canis97/actions/workflows/ci.yml/badge.svg)](https://github.com/gabeosx/canis97/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/gabeosx/canis97?display_name=tag&sort=semver)](https://github.com/gabeosx/canis97/releases/latest)
